@@ -8,4 +8,4 @@ RheSER: Learning Rheological Relationship with Oscillatory Contextual Perception
 
 
 ## 📊 Datasets
-The performance of HarSER is evaluated on three benchmark datasets: IEMOCAP, EMO-DB, and MSP-Podcast. Empirical evaluations demonstrate that RheSER achieves substantial improvements over existing state-of-the-art methods.
+The performance of RheSER is evaluated on three benchmark datasets: IEMOCAP, EMO-DB, and MSP-Podcast. Empirical evaluations demonstrate that RheSER achieves substantial improvements over existing state-of-the-art methods.
